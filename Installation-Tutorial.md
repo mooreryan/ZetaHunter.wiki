@@ -1,3 +1,14 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**
+
+- [Installing ZetaHunter](#installing-zetahunter)
+  - [Install Ruby Version Manager](#install-ruby-version-manager)
+  - [Install Ruby](#install-ruby)
+  - [Install ZetaHunter and its dependencies](#install-zetahunter-and-its-dependencies)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Installation Tutorial #
 
 This mini tutorial will walk you through installing `ZetaHunter`
