@@ -56,7 +56,6 @@ Try it out!
 should spit out
 
     /usr/local/bin/run_zeta_hunter
-
     $ run_zeta_hunter -h
 
 will display the help banner.
