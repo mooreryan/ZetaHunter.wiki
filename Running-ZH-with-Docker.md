@@ -11,15 +11,15 @@ If you don't have Docker, follow the instructions to install it here:
 
 Check to make sure everything is working by typing
 
-```$ docker info```
+    $ docker info
 
 If you get the following error
 
-```docker: Cannot connect to the Docker daemon. Is the docker daemon running on this host?```
+    docker: Cannot connect to the Docker daemon. Is the docker daemon running on this host?
 
 Try the following (replace `mooreryan` with your user name):
 
-```sudo usermod -aG docker mooreryan```
+    sudo usermod -aG docker mooreryan
 
 
 If you get the following error 
