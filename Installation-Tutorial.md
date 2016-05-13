@@ -37,7 +37,6 @@ Install [RVM](https://rvm.io/) (Ruby version manager)
 *Note*: In some cases, your computer may have `gpg2` instead of `gpg`.
 
     $ \curl -sSL https://get.rvm.io | bash -s stable
-
     $ source /home/mooreryan/.rvm/scripts/rvm
 
 Check the installation by typing
