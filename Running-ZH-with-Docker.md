@@ -13,7 +13,7 @@ Check to make sure everything is working by typing
 
     $ docker info
 
-If you get the following error
+*Note*: If you get the following error
 
     docker: Cannot connect to the Docker daemon. Is the docker daemon running on this host?
 
@@ -21,13 +21,14 @@ Try the following (replace `mooreryan` with your user name):
 
     sudo usermod -aG docker mooreryan
 
-
-If you get the following error 
-
 ## Mac
+
+### Start Docker
 
 After installing Docker, opne the Launchpad and click the `Docker
 Quickstart Terminal` icon.
+
+### Download ZetaHunter Image
 
 In the terminal window that opens, enter the following command
 
@@ -35,9 +36,20 @@ In the terminal window that opens, enter the following command
 
 to download the latest `ZetaHunter` Docker image to your computer.
 
+*Note*: If you get the error
+
+    Cannot connect to the Docker daemon. Is the docker daemon running on this host?
+
+Run the following command
+
+    $ eval "$(docker-machine env default)"
+
+You might want to put this line in your `profile` or its equivalent.
+
 *Note*: If you already have the `ZetaHunter` Docker image, this is
  only necessary to ensure you have the latest version of `ZetaHunter`.
 
+### Get the [run_zeta_hunter](https://raw.githubusercontent.com/mooreryan/ZetaHunter/master/bin/run_zeta_hunter) script
 Download
 [this](https://raw.githubusercontent.com/mooreryan/ZetaHunter/master/bin/run_zeta_hunter)
 perl script, and change the permissions to executable.
@@ -56,6 +68,9 @@ Try it out!
 should spit out
 
     /usr/local/bin/run_zeta_hunter
+
+and
+
     $ run_zeta_hunter -h
 
 will display the help banner.
