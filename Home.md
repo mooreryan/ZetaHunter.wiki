@@ -17,7 +17,7 @@ ZetaHunter also supports user-provided curated OTU databases for sequence OTU bi
 
 ## Citation ##
 
-If you find ZetaHunter useful in your research, please site:
+If you find ZetaHunter useful in your research, please cite:
 
 McAllister, SM, RM Moore, and CS Chan. 2018. ZetaHunter: a reproducible taxonomic classification tool for tracking the ecology of the Zetaproteobacteria and other poorly-resolved taxa. bioRxiv, doi:10.1101/359620
 
