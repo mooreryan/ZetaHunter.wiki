@@ -14,3 +14,11 @@ ZetaHunter also supports user-provided curated OTU databases for sequence OTU bi
 4. Multi-threaded processing
 5. Chimera checking
 6. Flags for sequences not related to the curated database (i.e. not Zetaproteobacteria)
+
+## Citation ##
+
+If you find ZetaHunter useful in your research, please site:
+
+McAllister, SM, RM Moore, and CS Chan. 2018. ZetaHunter: a reproducible taxonomic classification tool for tracking the ecology of the Zetaproteobacteria and other poorly-resolved taxa. bioRxiv, doi:10.1101/359620
+
+<Link to BioRxiv Manuscript>(https://www.biorxiv.org/content/early/2018/07/03/359620)
