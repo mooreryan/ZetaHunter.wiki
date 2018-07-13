@@ -23,4 +23,4 @@ If you find ZetaHunter useful in your research, please cite:
 McAllister, SM, RM Moore, and CS Chan. 2018. ZetaHunter: a reproducible taxonomic classification tool for tracking the ecology of the Zetaproteobacteria and other poorly-resolved taxa. bioRxiv 359620; doi: https://doi.org/10.1101/359620
 ```
 
-[Link to bioRxiv Manuscript](https://www.biorxiv.org/content/early/2018/07/03/359620)
+Also, check out the [ZetaHunter preprint](https://www.biorxiv.org/content/early/2018/07/03/359620)!
