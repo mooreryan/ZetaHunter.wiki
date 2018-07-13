@@ -11,7 +11,7 @@
 
 # Installation Tutorial #
 
-*Note:* We recommend using the ZetaHunter Docker image rather than installing ZetaHunter yourself as there are quite a few dependencies that need to be met and have the proper versions.
+*Note:* We recommend using the [ZetaHunter Docker image](https://github.com/mooreryan/ZetaHunter/wiki/Running-ZH-with-Docker) rather than installing ZetaHunter yourself. 
 
 This mini tutorial will walk you through installing `ZetaHunter`
 starting from a clean install of Lubuntu (a lightweight version of
