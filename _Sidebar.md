@@ -10,6 +10,7 @@ ZetaHunter Info
 * [Output files](./Output-files)
 * [Pipeline info & flowchart](./Pipeline-info-&-flowchart)
 * [Suggested Citations](./Suggested-CItations)
+* [Random stuff](./Random-info)
 
 ZetaHunter Database
 
