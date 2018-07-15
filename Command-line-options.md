@@ -41,3 +41,41 @@ This file will have info about the sequence in ZH's gold database.  If you wante
 ### --mask
 
 The mask used by ZH.  It is a fasta file with an alignment, but instead of nucleotides, it has a `*` character indicating columns of the alignment to be included in the mask.  We provide one of these for Zetaproteobacteria classification.
+
+### --db-seqs
+
+These are the actual sequences used to classify user queries.  By default it is the Zetaproteobacteria Gold Database.
+
+### --mothur, --sortmerna, --indexdb-rna
+
+These arguments are used to specify the path to each of their respective executable binaries.  ZetaHunter comes bundled with the binaries it uses so you don't have to worry about these.  But if for some reason you want to use a different version, you can specify the path to the binaries here.  Note that we don't recommend this as testing is done with the versions included in ZetaHunter.
+
+### --cluster-method
+
+The type of clustering you want to do furthest neighbor (complete linkage), average neighbor, or nearest nearest neighbor (single linkage).
+
+From the [mothur website](https://www.mothur.org/wiki/Cluster#method):
+
+> Nearest neighbor: Each of the sequences within an OTU are at most X% distant from the most similar sequence in the OTU.
+> Furthest neighbor: All of the sequences within an OTU are at most X% distant from all of the other sequences within the OTU.
+> Average neighbor: This method is a middle ground between the other two algorithms.
+
+### --otu-percent
+
+By default, OTU cutoff percentage is 97%, but you can change it to whatever you want with this option.  If you change it to 90% then the OTU definition would group together organisms that are more distantly related.  Whereas if you selected 99% for this, then there would be more splitting of groups than the default.
+
+### --check-chimeras, --no-check-chimeras
+
+These flags control chimera checking.  We use uchime as implemented in mothur for this step.  This step is a bit slow, so you can disable it to save some time if you're feeling good about your sequences.
+
+### --base
+
+The base name used in the output files.  By default it uses a base name with a timestamp like: `ZH_2018_07_15_13_38` for ZetaHunter 2018-07-15 ran at 1:38 pm.
+
+### --debug 
+
+An option you can try when things go wrong.  This was mainly used in the early stages of developing ZetaHunter.
+
+### --version
+
+Print out version and contact info.  If you find a bug or use ZetaHunter in you research, it is good to note the version of the program that you're using!
