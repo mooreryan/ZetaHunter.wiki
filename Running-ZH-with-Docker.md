@@ -39,3 +39,7 @@ will display the help banner.
 ## Updating the Docker image
 
 You don't have to worry about this manually.  The first thing that `run_zeta_hunter` does is check to make sure you have the latest ZetaHunter Docker image, and if not, it will automatically update it for you.
+
+## More info
+
+If you want to see some step-by-step examples for using ZetaHunter, check out the [example datasets](https://github.com/mooreryan/ZetaHunter_examples).
