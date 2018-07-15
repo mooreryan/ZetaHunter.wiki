@@ -20,6 +20,14 @@ Here are all the options as of [version 1.0.7](https://github.com/mooreryan/Zeta
   -h, --help                                   Show this message
 ```
 
+## Most important options
+
+To keep things simple, for most ZetaHunter runs, you will only need to worry about these three options:
+
+- `--inaln`
+- `--outdir`
+- `--threads`
+
 ## Detailed info
 
 ### --inaln
