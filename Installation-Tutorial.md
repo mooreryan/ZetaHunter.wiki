@@ -63,7 +63,7 @@ You can check this by typing
 
     $ which ruby
 
-If you get something like
+and you get something like this
 
     /home/mooreryan/.rvm/rubies/ruby-2.3.0/bin/ruby
 
@@ -89,13 +89,11 @@ dependencies for Ruby projects.
     $ gem install bundler
 
 Download the latest release from the release tab. Let's assume this is
-version `0.0.6`.
+version `1.0.7`, and that you saved it to `~/Downloads`.
 
-    $ mkdir ~/vendor
-    $ mv ~/Downloads/ZetaHunter-0.0.6.tar.gz ~/vendor
-    $ cd ~/vendor
-    $ tar xzf ZetaHunter-0.0.6.tar.gz
-    $ cd ZetaHunter-0.0.6
+    $ cd ~/Donwloads
+    $ tar xzf ZetaHunter-1.0.7.tar.gz
+    $ cd ZetaHunter-1.0.7
 
 Install the Ruby dependencies for `ZetaHunter`.
 
