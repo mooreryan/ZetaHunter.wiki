@@ -3,11 +3,12 @@
 Tutorials
 * [Installation Tutorial](./Installation-Tutorial)
 * [Running ZH with Docker](./Running-ZH-with-Docker)
+* [ZetaHunter command line options](./Command-line-options)
 
 ZetaHunter Info
 
 * [Overview](./Overview)
-* [Input files](https://github.com/mooreryan/ZetaHunter/wiki/Input-files)
+* [Input files](./Input-files)
 * [Output files](./Output-files)
 * [Pipeline info & flowchart](./Pipeline-info-&-flowchart)
 * [Suggested Citations](./Suggested-CItations)
