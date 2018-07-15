@@ -1,14 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**
-
-- [Installing ZetaHunter](#installing-zetahunter)
-  - [Install Ruby Version Manager](#install-ruby-version-manager)
-  - [Install Ruby](#install-ruby)
-  - [Install ZetaHunter and its dependencies](#install-zetahunter-and-its-dependencies)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 # Installation Tutorial #
 
 *Note:* We recommend using the [ZetaHunter Docker image](https://github.com/mooreryan/ZetaHunter/wiki/Running-ZH-with-Docker) rather than installing ZetaHunter yourself. 
@@ -104,3 +93,7 @@ If everything went well, you can now run `ZetaHunter`! Try it out....
     $ ruby zeta_hunter.rb -h
 
 And you should see the help screen.
+
+## More info
+
+If you want to see some step-by-step examples for using ZetaHunter, check out the [example datasets](https://github.com/mooreryan/ZetaHunter_examples).
