@@ -7,6 +7,7 @@ Tutorials
 ZetaHunter Info
 
 * [Overview](./Overview)
+* [Input files](https://github.com/mooreryan/ZetaHunter/wiki/Input-files)
 * [Output files](./Output-files)
 * [Pipeline info & flowchart](./Pipeline-info-&-flowchart)
 * [Suggested Citations](./Suggested-CItations)
