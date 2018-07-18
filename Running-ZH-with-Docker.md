@@ -2,8 +2,7 @@
 
 ## Install Docker
 
-If you don't have Docker, follow the instructions to install it here:
-[here](https://docs.docker.com/install/).
+If you don't have Docker, follow the instructions to install it [here](https://docs.docker.com/install/).
 
 *Note*: If you have Windows, running `ZetaHunter` with Docker may be your only option. ZH has *not* been tested on Windows.
 
