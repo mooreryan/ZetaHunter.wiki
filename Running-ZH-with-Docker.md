@@ -4,7 +4,7 @@
 
 If you don't have Docker, follow the instructions to install it [here](https://docs.docker.com/install/).
 
-*Note*: If you have Windows, running `ZetaHunter` with Docker may be your only option. ZH has *not* been tested on Windows.
+*Note*: If you have Windows, running `ZetaHunter` with Docker may be your only option.  We haven't tried to install ZH from source on a Windows PC, but the Docker-ized version of ZH has been tested on a Windows 7 virtual machine.  (If you have Windows and get ZH working, let us know!)
 
 If you're on a Mac, you need to start the Docker app to run Docker images.  After installing Docker, open the Launchpad and click the `Docker` app icon.  You should see a little whale icon in the top menu bar of your screen.
 
