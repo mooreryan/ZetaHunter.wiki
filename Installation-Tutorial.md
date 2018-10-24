@@ -78,11 +78,11 @@ dependencies for Ruby projects.
     $ gem install bundler
 
 Download the latest release from the release tab. Let's assume this is
-version `1.0.7`, and that you saved it to `~/Downloads`.
+version `1.0.11`, and that you saved it to `~/Downloads`.
 
     $ cd ~/Donwloads
-    $ tar xzf ZetaHunter-1.0.7.tar.gz
-    $ cd ZetaHunter-1.0.7
+    $ tar xzf ZetaHunter-1.0.11.tar.gz
+    $ cd ZetaHunter-1.0.11
 
 Install the Ruby dependencies for `ZetaHunter`.
 
